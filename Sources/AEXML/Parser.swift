@@ -1,6 +1,6 @@
 /**
  *  https://github.com/tadija/AEXML
- *  Copyright © Marko Tadić 2014-2024
+ *  Copyright © Marko Tadić 2014-2026
  *  Licensed under the MIT license
  */
 
@@ -40,6 +40,9 @@ internal class AEXMLParser: NSObject, XMLParserDelegate {
     // MARK: - API
     
     func parse() throws {
+        // FoundationXML on Linux can report success for empty input.
+        guard !data.isEmpty else { throw AEXMLError.parsingFailed }
+
         let parser = XMLParser(data: data)
         parser.delegate = self
 

@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		40E18B7BF85B8B9527D122C8 /* plant_catalog.xml in Resources */ = {isa = PBXBuildFile; fileRef = 8B080D3721504733009B8DBB /* plant_catalog.xml */; };
+		61118209290D05F9FF8C2731 /* AEXMLTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B080D482150489F009B8DBB /* AEXMLTests.swift */; };
+		6185D37074128B7FE30F9E46 /* whitespace_examples.xml in Resources */ = {isa = PBXBuildFile; fileRef = 8B080D3821504733009B8DBB /* whitespace_examples.xml */; };
+		7CF7D53853F6B3E8EAEF2660 /* AEXML.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8B4A92DF1BDD5D330011F36F /* AEXML.framework */; };
 		8B080D1521504662009B8DBB /* Document.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B080D1021504662009B8DBB /* Document.swift */; };
 		8B080D1621504662009B8DBB /* Document.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B080D1021504662009B8DBB /* Document.swift */; };
 		8B080D1721504662009B8DBB /* Document.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B080D1021504662009B8DBB /* Document.swift */; };
@@ -50,6 +54,15 @@
 		8B79A7DA2B571A3E00826C72 /* Builders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B79A7D82B571A3E00826C72 /* Builders.swift */; };
 		8B79A7DB2B571A3E00826C72 /* Builders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B79A7D82B571A3E00826C72 /* Builders.swift */; };
 		8B79A7DC2B571A3E00826C72 /* Builders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B79A7D82B571A3E00826C72 /* Builders.swift */; };
+		9434FE0C30A5D3EF00FD5DA8 /* PerformanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9434FE0B30A5D3E700FD5DA8 /* PerformanceTests.swift */; };
+		9434FE0D30A5D3EF00FD5DA8 /* PerformanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9434FE0B30A5D3E700FD5DA8 /* PerformanceTests.swift */; };
+		9434FE0E30A5D3EF00FD5DA8 /* PerformanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9434FE0B30A5D3E700FD5DA8 /* PerformanceTests.swift */; };
+		9434FE0F30A5D3EF00FD5DA8 /* PerformanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9434FE0B30A5D3E700FD5DA8 /* PerformanceTests.swift */; };
+		9434FE1130A6944000FD5DA8 /* SharedTesting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9434FE1030A6943700FD5DA8 /* SharedTesting.swift */; };
+		9434FE1230A6944000FD5DA8 /* SharedTesting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9434FE1030A6943700FD5DA8 /* SharedTesting.swift */; };
+		9434FE1330A6944000FD5DA8 /* SharedTesting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9434FE1030A6943700FD5DA8 /* SharedTesting.swift */; };
+		9434FE1430A6944000FD5DA8 /* SharedTesting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9434FE1030A6943700FD5DA8 /* SharedTesting.swift */; };
+		E73012EF09B870998ECE2837 /* example.xml in Resources */ = {isa = PBXBuildFile; fileRef = 8B080D3621504733009B8DBB /* example.xml */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -74,9 +87,17 @@
 			remoteGlobalIDString = 8B4A92BD1BDD5B300011F36F;
 			remoteInfo = "AEXML tvOS";
 		};
+		C3EF54EC310F5BAF2C006289 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8BFE78A119F0054100914487 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8B4A92DE1BDD5D330011F36F;
+			remoteInfo = "AEXML watchOS";
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		356B5E9831F9084C077C1BC8 /* AEXML watchOS Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AEXML watchOS Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		8B080D1021504662009B8DBB /* Document.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Document.swift; sourceTree = "<group>"; };
 		8B080D1121504662009B8DBB /* Element.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Element.swift; sourceTree = "<group>"; };
 		8B080D1221504662009B8DBB /* Error.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Error.swift; sourceTree = "<group>"; };
@@ -90,6 +111,7 @@
 		8B080D3821504733009B8DBB /* whitespace_examples.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = whitespace_examples.xml; sourceTree = "<group>"; };
 		8B080D482150489F009B8DBB /* AEXMLTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AEXMLTests.swift; sourceTree = "<group>"; };
 		8B0D48AA1C594F8D0075C8BF /* CHANGELOG.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CHANGELOG.md; sourceTree = "<group>"; };
+		8B3BE44E30A924FA0086B8C4 /* swift.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; name = swift.yml; path = .github/workflows/swift.yml; sourceTree = "<group>"; };
 		8B4A92791BDD47210011F36F /* AEXML.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AEXML.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8B4A928A1BDD49390011F36F /* AEXML.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AEXML.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8B4A92991BDD4CEF0011F36F /* AEXML iOS Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AEXML iOS Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -102,6 +124,8 @@
 		8BD7A14319F0093F005F73F4 /* LICENSE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
 		8BD7A14419F0093F005F73F4 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		8BDEBA8C1AEC588700A12D92 /* AEXML_DocX.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = AEXML_DocX.podspec; sourceTree = "<group>"; };
+		9434FE0B30A5D3E700FD5DA8 /* PerformanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerformanceTests.swift; sourceTree = "<group>"; };
+		9434FE1030A6943700FD5DA8 /* SharedTesting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedTesting.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -154,6 +178,14 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FF992CB8DCBAE4C124B4E62 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7CF7D53853F6B3E8EAEF2660 /* AEXML.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -212,6 +244,8 @@
 		8B080D472150489F009B8DBB /* AEXMLTests */ = {
 			isa = PBXGroup;
 			children = (
+				9434FE1030A6943700FD5DA8 /* SharedTesting.swift */,
+				9434FE0B30A5D3E700FD5DA8 /* PerformanceTests.swift */,
 				8B080D3521504733009B8DBB /* Resources */,
 				8B080D482150489F009B8DBB /* AEXMLTests.swift */,
 			);
@@ -225,6 +259,7 @@
 				8BD7A14419F0093F005F73F4 /* README.md */,
 				8B0D48AA1C594F8D0075C8BF /* CHANGELOG.md */,
 				8BDEBA8C1AEC588700A12D92 /* AEXML_DocX.podspec */,
+				8B3BE44E30A924FA0086B8C4 /* swift.yml */,
 			);
 			name = "Supporting Files";
 			sourceTree = "<group>";
@@ -254,6 +289,7 @@
 				8B4A92BE1BDD5B300011F36F /* AEXML.framework */,
 				8B4A92CC1BDD5BB20011F36F /* AEXML tvOS Tests.xctest */,
 				8B4A92DF1BDD5D330011F36F /* AEXML.framework */,
+				356B5E9831F9084C077C1BC8 /* AEXML watchOS Tests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -296,6 +332,24 @@
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
+		3AC12BA32F9A002EF79A337C /* AEXML watchOS Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B7498F7514B2C2226CFDEB5C /* Build configuration list for PBXNativeTarget "AEXML watchOS Tests" */;
+			buildPhases = (
+				AFD219D1A28267B51EA1C0BA /* Sources */,
+				8FF992CB8DCBAE4C124B4E62 /* Frameworks */,
+				353DF2FEFDCEF1D3AC550C7C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B0AC6507B4182E91FB4F5DF6 /* PBXTargetDependency */,
+			);
+			name = "AEXML watchOS Tests";
+			productName = "AEXML watchOS Tests";
+			productReference = 356B5E9831F9084C077C1BC8 /* AEXML watchOS Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		8B4A92781BDD47210011F36F /* AEXML iOS */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 8B4A92801BDD47210011F36F /* Build configuration list for PBXNativeTarget "AEXML iOS" */;
@@ -430,9 +484,12 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastSwiftUpdateCheck = 0710;
-				LastUpgradeCheck = 1520;
+				LastUpgradeCheck = 2720;
 				ORGANIZATIONNAME = AE;
 				TargetAttributes = {
+					3AC12BA32F9A002EF79A337C = {
+						CreatedOnToolsVersion = 7.1;
+					};
 					8B4A92781BDD47210011F36F = {
 						CreatedOnToolsVersion = 7.1;
 						LastSwiftMigration = 1020;
@@ -485,11 +542,22 @@
 				8B4A92981BDD4CEF0011F36F /* AEXML iOS Tests */,
 				8B4A92AA1BDD54F50011F36F /* AEXML macOS Tests */,
 				8B4A92CB1BDD5BB20011F36F /* AEXML tvOS Tests */,
+				3AC12BA32F9A002EF79A337C /* AEXML watchOS Tests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		353DF2FEFDCEF1D3AC550C7C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E73012EF09B870998ECE2837 /* example.xml in Resources */,
+				6185D37074128B7FE30F9E46 /* whitespace_examples.xml in Resources */,
+				40E18B7BF85B8B9527D122C8 /* plant_catalog.xml in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		8B4A92771BDD47210011F36F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -581,7 +649,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9434FE0D30A5D3EF00FD5DA8 /* PerformanceTests.swift in Sources */,
 				8B080D4A2150489F009B8DBB /* AEXMLTests.swift in Sources */,
+				9434FE1130A6944000FD5DA8 /* SharedTesting.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -589,7 +659,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9434FE0C30A5D3EF00FD5DA8 /* PerformanceTests.swift in Sources */,
 				8B080D4C2150489F009B8DBB /* AEXMLTests.swift in Sources */,
+				9434FE1330A6944000FD5DA8 /* SharedTesting.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -610,7 +682,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9434FE0E30A5D3EF00FD5DA8 /* PerformanceTests.swift in Sources */,
 				8B080D4B2150489F009B8DBB /* AEXMLTests.swift in Sources */,
+				9434FE1430A6944000FD5DA8 /* SharedTesting.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -624,6 +698,16 @@
 				8B080D1E21504662009B8DBB /* Error.swift in Sources */,
 				8B080D1621504662009B8DBB /* Document.swift in Sources */,
 				8B79A7DC2B571A3E00826C72 /* Builders.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFD219D1A28267B51EA1C0BA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9434FE0F30A5D3EF00FD5DA8 /* PerformanceTests.swift in Sources */,
+				61118209290D05F9FF8C2731 /* AEXMLTests.swift in Sources */,
+				9434FE1230A6944000FD5DA8 /* SharedTesting.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -645,13 +729,39 @@
 			target = 8B4A92BD1BDD5B300011F36F /* AEXML tvOS */;
 			targetProxy = 8B4A92D21BDD5BB20011F36F /* PBXContainerItemProxy */;
 		};
+		B0AC6507B4182E91FB4F5DF6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8B4A92DE1BDD5D330011F36F /* AEXML watchOS */;
+			targetProxy = C3EF54EC310F5BAF2C006289 /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		2F0D18F9A14895DB46BC8306 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXMLTests.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "net.tadija.AEXML-watchOS-Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = watchos;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
 		8B4A927E1BDD47210011F36F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_IDENTITY = "";
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
@@ -678,6 +788,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_IDENTITY = "";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
@@ -769,13 +880,15 @@
 		8B4A92A11BDD4CEF0011F36F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = "";
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXMLTests.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "net.tadija.AEXML-iOS-Tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -786,14 +899,16 @@
 		8B4A92A21BDD4CEF0011F36F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = "";
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXMLTests.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "net.tadija.AEXML-iOS-Tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -806,14 +921,16 @@
 		8B4A92B31BDD54F50011F36F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				COMBINE_HIDPI_IMAGES = YES;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXMLTests.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "net.tadija.AEXML-macOS-Tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
@@ -823,15 +940,17 @@
 		8B4A92B41BDD54F50011F36F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				COMBINE_HIDPI_IMAGES = YES;
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXMLTests.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "net.tadija.AEXML-macOS-Tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
@@ -844,6 +963,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_IDENTITY = "";
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
@@ -853,8 +973,13 @@
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXML.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu99 gnu++11";
 				PRODUCT_BUNDLE_IDENTIFIER = net.tadija.AEXML;
 				PRODUCT_NAME = AEXML;
 				SDKROOT = appletvos;
@@ -867,6 +992,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_IDENTITY = "";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEFINES_MODULE = YES;
@@ -877,8 +1003,13 @@
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXML.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu99 gnu++11";
 				PRODUCT_BUNDLE_IDENTIFIER = net.tadija.AEXML;
 				PRODUCT_NAME = AEXML;
 				SDKROOT = appletvos;
@@ -892,13 +1023,15 @@
 		8B4A92D51BDD5BB20011F36F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = "";
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXMLTests.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "net.tadija.AEXML-tvOS-Tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -910,14 +1043,16 @@
 		8B4A92D61BDD5BB20011F36F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = "";
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXMLTests.plist";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "net.tadija.AEXML-tvOS-Tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -932,6 +1067,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_IDENTITY = "";
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEFINES_MODULE = YES;
@@ -942,8 +1078,13 @@
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXML.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu99 gnu++11";
 				PRODUCT_BUNDLE_IDENTIFIER = net.tadija.AEXML;
 				PRODUCT_NAME = AEXML;
 				SDKROOT = watchos;
@@ -951,7 +1092,6 @@
 				TARGETED_DEVICE_FAMILY = 4;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
-				WATCHOS_DEPLOYMENT_TARGET = 4.0;
 			};
 			name = Debug;
 		};
@@ -959,6 +1099,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_IDENTITY = "";
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
@@ -970,8 +1111,13 @@
 				GCC_NO_COMMON_BLOCKS = YES;
 				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXML.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu99 gnu++11";
 				PRODUCT_BUNDLE_IDENTIFIER = net.tadija.AEXML;
 				PRODUCT_NAME = AEXML;
 				SDKROOT = watchos;
@@ -981,7 +1127,6 @@
 				TARGETED_DEVICE_FAMILY = 4;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
-				WATCHOS_DEPLOYMENT_TARGET = 4.0;
 			};
 			name = Release;
 		};
@@ -1034,19 +1179,21 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				MACOSX_DEPLOYMENT_TARGET = 10.13;
-				MARKETING_VERSION = 4.7.0;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				MARKETING_VERSION = 4.7.4;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = XCODE;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TVOS_DEPLOYMENT_TARGET = 12.0;
+				TVOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_TVOS_DEPLOYMENT_TARGET)";
 				VERSIONING_SYSTEM = "apple-generic";
-				WATCHOS_DEPLOYMENT_TARGET = 4.0;
+				WATCHOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_WATCHOS_DEPLOYMENT_TARGET)";
+				XROS_DEPLOYMENT_TARGET = "$(RECOMMENDED_XROS_DEPLOYMENT_TARGET)";
 			};
 			name = Debug;
 		};
@@ -1092,18 +1239,43 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				MACOSX_DEPLOYMENT_TARGET = 10.13;
-				MARKETING_VERSION = 4.7.0;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				MARKETING_VERSION = 4.7.4;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = XCODE;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TVOS_DEPLOYMENT_TARGET = 12.0;
+				TVOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_TVOS_DEPLOYMENT_TARGET)";
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
-				WATCHOS_DEPLOYMENT_TARGET = 4.0;
+				WATCHOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_WATCHOS_DEPLOYMENT_TARGET)";
+				XROS_DEPLOYMENT_TARGET = "$(RECOMMENDED_XROS_DEPLOYMENT_TARGET)";
+			};
+			name = Release;
+		};
+		B3C6D6247013117C45548388 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Resources/AEXMLTests.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "net.tadija.AEXML-watchOS-Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = watchos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = 4;
 			};
 			name = Release;
 		};
@@ -1178,6 +1350,15 @@
 			buildConfigurations = (
 				8BFE78C619F0054200914487 /* Debug */,
 				8BFE78C719F0054200914487 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B7498F7514B2C2226CFDEB5C /* Build configuration list for PBXNativeTarget "AEXML watchOS Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F0D18F9A14895DB46BC8306 /* Debug */,
+				B3C6D6247013117C45548388 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
