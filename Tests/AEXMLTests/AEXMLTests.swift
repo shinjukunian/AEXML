@@ -444,7 +444,13 @@ class AEXMLTests: SharedTesting {
 
     @Test
     func testXMLString() {
-        let testDocument = AEXMLDocument()
+        // This fork's `AEXMLDocument.xmlCompact` is driven by `options.escape` / `options.lineSeparator`
+        // (unescaped, newline after header by default — see `testXMLCompactForkDefaults`).
+        // Configure upstream-equivalent behaviour here.
+        var options = AEXMLOptions()
+        options.escape = true
+        options.lineSeparator = ""
+        let testDocument = AEXMLDocument(options: options)
         let children = testDocument.addChild(name: "children")
         children.addChild(name: "child", value: "value", attributes: ["attribute" : "attributeValue<&>"])
         children.addChild(name: "child")
@@ -461,7 +467,10 @@ class AEXMLTests: SharedTesting {
 
     @Test
     func testXMLStringKeepsTabsAndCarriageReturns() throws {
-        let testDocument = AEXMLDocument()
+        // Round-tripping requires escaping, which is opt-in for this fork's `xmlCompact`.
+        var options = AEXMLOptions()
+        options.escape = true
+        let testDocument = AEXMLDocument(options: options)
         testDocument.addChild(name: "child", value: "a\tb\r\nc", attributes: ["attribute" : "x\ty\rz"])
 
         for xml in [testDocument.xml, testDocument.xmlCompact, testDocument.xmlSpaces, testDocument.xmlDoubleSpace] {
@@ -469,5 +478,17 @@ class AEXMLTests: SharedTesting {
             #expect(parsedDocument.root.value == "a\tb\r\nc", "Should keep tabs and carriage returns in values.")
             #expect(parsedDocument.root.attributes["attribute"] == "x\ty\rz", "Should keep tabs and carriage returns in attributes.")
         }
+    }
+
+    @Test
+    func testXMLCompactForkDefaults() {
+        // Fork-specific (DocX): by default `AEXMLDocument.xmlCompact` does not escape
+        // and separates the header from the root with `options.lineSeparator` ("\n").
+        let testDocument = AEXMLDocument()
+        let children = testDocument.addChild(name: "children")
+        children.addChild(name: "child", value: "a<b", attributes: ["attribute" : "x&y"])
+        children.addChild(name: "child")
+
+        #expect(testDocument.xmlCompact == "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"no\"?>\n<children><child attribute=\"x&y\">a<b</child><child /></children>", "Fork default compact output should be unescaped with a newline after the header.")
     }
 }
